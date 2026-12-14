@@ -178,8 +178,6 @@ Not yet. Checkout is not open.
 
 ## The maker
 
-<p align="center"><img src="assets/rishav.webp" width="160" alt="Rishav Mishra"></p>
-
 <p align="center"><a href="https://rishavm713-create.github.io/"><img src="assets/maker.svg" width="900" alt="Rishav Mishra, content and growth leader. Builds AI products, including EditSutra and Token Zombie."></a></p>
 
 <p align="center">
