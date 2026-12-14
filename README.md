@@ -176,14 +176,8 @@ Not yet. Checkout is not open.
 
 </details>
 
-## The maker
-
-<p align="center"><a href="https://rishavm713-create.github.io/"><img src="assets/maker.svg" width="900" alt="Rishav Mishra, content and growth leader. Builds AI products, including EditSutra and Token Zombie."></a></p>
-
-<p align="center">
-<a href="https://rishavm713-create.github.io/"><b>Portfolio</b></a> · <a href="https://editsutra.github.io/">EditSutra</a> · <a href="https://github.com/rishavm713-create/file-sutra">FileSutra</a> · <a href="https://github.com/rishavm713-create/token-zombie">Token Zombie</a> · <a href="https://github.com/rishavm713-create/websutra">WebSutra</a> · <a href="https://github.com/rishavm713-create/jobsutra">JobSutra</a>
-</p>
-
 ---
 
-<p align="center"><sub>A Sutra Intelligence product, built by Rishav Mishra · <a href="https://rishavm713-create.github.io/sutra-intelligence-site/">Sutra Intelligence</a></sub></p>
+<p align="center">ClientSutra is one of the <a href="https://rishavm713-create.github.io/sutra-intelligence-site/">Sutra Intelligence</a> products · Created by <a href="https://github.com/rishavm713-create">Rishav Mishra</a> · <a href="https://rishavm713-create.github.io/">Portfolio</a></p>
+
+<p align="center"><a href="https://rishavm713-create.github.io/sutra-intelligence-site/">Sutra Intelligence</a> · <a href="https://github.com/rishavm713-create/file-sutra">FileSutra</a> · <a href="https://editsutra.github.io/">EditSutra</a> · <a href="https://github.com/rishavm713-create/token-zombie">Token Zombie</a> · <a href="https://github.com/rishavm713-create/jobsutra">JobSutra</a> · <a href="https://github.com/rishavm713-create/websutra">WebSutra</a></p>
