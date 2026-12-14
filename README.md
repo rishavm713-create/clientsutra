@@ -3,7 +3,7 @@
 <h3 align="center">Built to get you client conversations, not another “seen”.<br>It finds people, does the homework, writes the message. You say yes.</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/price-%E2%82%B9999%20one%20time-47f831?style=flat-square" alt="price-Rs 999 one time"> <img src="https://img.shields.io/badge/checkout-not%20open%20yet-555555?style=flat-square" alt="checkout-not open yet"> <img src="https://img.shields.io/badge/Mac%20%C2%B7%20Windows%20untested-555555?style=flat-square" alt="Mac %C2%B7 Windows untested"> <img src="https://img.shields.io/badge/licence-paid%20software-555555?style=flat-square" alt="licence-paid software">
+<img src="https://img.shields.io/badge/price-%E2%82%B9999%20one%20time-1a7f37?style=for-the-badge&labelColor=161b22" alt="Price ₹999 one time"> <img src="https://img.shields.io/badge/built%20with-Claude-b35a32?style=for-the-badge&labelColor=161b22" alt="Built with Claude"> <img src="https://img.shields.io/badge/you%20approve-every%20message-6f42c1?style=for-the-badge&labelColor=161b22" alt="You approve every message"> <img src="https://img.shields.io/badge/your%20data-stays%20on%20your%20computer-1f6feb?style=for-the-badge&labelColor=161b22" alt="Your data stays on your computer"> <img src="https://img.shields.io/badge/made%20for-macOS-30363d?style=for-the-badge&labelColor=161b22" alt="Made for macOS">
 </p>
 
 <p align="center">
