@@ -145,7 +145,11 @@ Nothing was sent.
 
 1. After payment you receive the download and your own licence key by email.
 2. Activate it once: `python3 engine/licence.py activate YOUR-KEY`
-3. The key is checked on your computer. The program runs only with a valid key.
+3. Activate once, with internet. The key then works on that one computer. To move it, reply to your purchase mail.
+
+**Licence:** one person, one computer. No sharing or reselling.
+
+**Refunds:** this is a digital product that can be copied and kept, so there are no refunds once the key and download are delivered. You are refunded if you are charged twice, if they are never delivered, or if it does not work as described on a supported computer and we cannot fix it within 7 days.
 
 Paid software, not open source. This repository holds the description and website, not the product.
 
