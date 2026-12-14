@@ -2,88 +2,50 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ClientSutra: find client leads, draft the message, send it yourself</title>
-<meta name="description" content="A local command line tool for freelancers and small content, video and automation teams: scan public job feeds for leads, draft outreach, track follow-ups. It never sends.">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ClientSutra: find clients and follow up</title>
+<meta name="description" content="ClientSutra finds prospects, researches each one, writes a package and a message for each, waits for your yes, and tracks replies, meetings, proposals and money received.">
+<meta name="theme-color" content="#02140d">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="clientsutra">
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar"><a class="brand" href="#main">ClientSutra</a>
-<nav aria-label="Page"><a href="#how">How</a><a href="#limits">Limits</a><a href="#buy">Buy</a></nav></header>
+<header><div class="wrap"><a class="brand" href="index.html"><span class="wm ">Client<b>Sutra</b></span></a><nav aria-label="Main"><ul><li><a href="index.html#does">Features</a></li><li><a href="index.html#requirements">Before you buy</a></li><li><a href="index.html#pricing">Price</a></li><li><a href="index.html#faq">FAQ</a></li></ul></nav></div></header>
 <main id="main">
-<section class="hero">
+<div class="hero"><div class="wrap split">
 <div>
-<h1>It writes the letter. You post it.</h1>
-<p class="lead">ClientSutra is for freelancers and small teams who sell content, video or automation work. It finds companies hiring for that work, drafts a message to each, and keeps your follow-ups. Nothing is sent by the tool.</p>
-<p><a class="btn" href="#buy">Buy ClientSutra</a> <a class="btn line" href="#desk">Try the number check</a></p>
+<p class="logo"><span class="wm big">Client<b>Sutra</b></span></p>
+<h1>Find the right clients. Send only what you approve.</h1>
+<p class="lead">ClientSutra finds prospects, researches each one, writes a package and a message for each, waits for your yes, and tracks replies, meetings, proposals and money received.</p>
+<p class="actions"><button type="button" class="btn solid " data-buy="clientsutra" disabled>Checkout opens soon</button><a class="btn" href="#does">See every feature</a></p>
+<p class="fine">₹999 one time. Licence key by email after payment.</p>
 </div>
-<div class="envelope" aria-hidden="true"><span class="to">To: a company you chose</span><span class="frank">SENT BY:<br>YOU</span></div>
-</section>
-
-<section id="desk" class="desk" aria-labelledby="deskh">
-<h2 id="deskh">A draft cannot be approved with a number you cannot back</h2>
-<p>This is the template draft the tool wrote for a sample lead, with sample facts. Add a claim such as <em>we grew 40% last year</em>, then press approve.</p>
-<div class="letter">
-<p class="head">queue/2/draft.md <span>AUTO-DRAFT (template, owner must read before approve)</span></p>
-<label for="draft">Draft message</label>
-<textarea id="draft" rows="11" spellcheck="false">Hi Example Studio team,
-
-Your posting states a budget of USD 36,000. Your opening for YouTube content lead tells me you need help with YouTube Shorts and long-form videos. I can deliver that as a remote freelancer or an outsourced team, end to end, with proof: 1M+ sample views on client content.
-
-Reply with a time that suits you for a short call, or a sample of one piece of work.
-
-Tell me if this is not relevant and I will stop.
-
-Your name</textarea>
-<details><summary>What the draft is allowed to draw on</summary>
-<p><strong>facts.md:</strong> 5 years; 1M+ sample views on client content; 12 clients served in 2025.</p>
-<p><strong>The posting:</strong> Pay 36,000. Remote, India. Needs video and SEO help on a monthly retainer.</p></details>
-<div class="actions"><button type="button" id="approve" class="btn">approve 2</button><button type="button" id="claim" class="btn line">Add an unproven claim</button></div>
-<p id="verdict" class="verdict" role="status"></p>
+<figure class="term"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>clientsutra: daily use</span></div><pre tabindex="0" aria-label="clientsutra: daily use"><code><span class="c">$ clientsutra</span><span class="d">asks your brief once, then runs the day and asks yes or no</span><span class="c">$ clientsutra research 3 --fetch</span><span class="d">quotes hiring, launches, size and prices from their own site</span><span class="c">$ clientsutra dashboard</span><span class="d">what only you need to do, and the pipeline</span><span class="c">$ clientsutra approve 3 5</span><span class="d">your yes to drafts</span><span class="c">$ clientsutra queue</span><span class="d">what may be sent now</span><span class="c">$ clientsutra board</span><span class="d">money received against your goal, and what to do today</span></code></pre><figcaption>Real commands, with descriptions from the program's help and guide. Numbers are examples.</figcaption></figure>
+</div></div>
+<section id="best"><div class="wrap"><h2>Why ClientSutra</h2><div class="cards"><article class="card"><h3>One command runs the whole day</h3><p>Replies, searches, drafts, follow-ups, queue and report. The first run reads your CV and asks only what is missing.</p></article><article class="card"><h3>Messages built on something seen</h3><p>A first message is queued only if it says something actually observed about that prospect and is not a copy of another.</p></article><article class="card"><h3>It sends nothing until you allow it</h3><p>You approve each draft by number. Sending is off until you switch it on in your own terminal, with a daily limit.</p></article></div></div></section>
+<section id="how" class="band"><div class="wrap"><h2>How it works</h2><ol class="steps"><li><h3>Run clientsutra</h3><p>Drag in your CV and answer the few questions it still has.</p></li><li><h3>Read and approve</h3><p>Each prospect gets research and a draft. Approve the ones you like by number.</p></li><li><h3>Follow through</h3><p>It queues, follows up, tracks replies and shows what only you need to do.</p></li></ol><ol class="flow" aria-label="The flow, in order"><li class="">Your brief</li><li class="">Find</li><li class="">Research</li><li class="">Draft</li><li class="yes">Your yes</li><li class="">Send</li><li class="">Follow up and track</li></ol></div></section>
+<section id="does"><div class="wrap"><h2>Everything it does</h2><div class="groups"><section class="group"><h3>Set up</h3><ul class="ticks"><li>Reads your CV or portfolio (file or link) and asks only what is missing</li><li>What you sell, which clients and places, smallest deal, email, booking page</li><li>Ready-made searches per kind of client, by city</li></ul></section><section class="group"><h3>Find</h3><ul class="ticks"><li>Business search on OpenStreetMap, or Google Maps with an optional tool</li><li>People you know, hiring posts, projects and partner agencies from your own lists</li><li>Job-alert emails turned into proposals you paste yourself</li><li>Email address checks and a do-not-contact list</li><li>Deal floor: no budget evidence or below your floor means not contacted</li></ul></section><section class="group"><h3>Research</h3><ul class="ticks"><li>Reads each prospect's own site: hiring, launches, size, prices</li><li>Competitor comparison and site audit</li><li>Their posting rhythm, from posts you supply</li><li>Public price ranges with their source pages</li><li>Facts carry a source and a date; the rest is labelled</li></ul></section><section class="group"><h3>Write and offer</h3><ul class="ticks"><li>A package per prospect: research, audit, plan, offer, proposal, outreach, meeting notes</li><li>Email and LinkedIn versions of a draft</li><li>Price range suggested from your own floor and packages</li><li>Quotes with milestones and a 50% advance</li><li>One-page white-label capability sheet</li></ul></section><section class="group"><h3>Send and follow up</h3><ul class="ticks"><li>Approve by number; a daily cap (20 by default)</li><li>Email sending or the official WhatsApp Business API, once you switch it on</li><li>Follow-ups drafted, opt-outs respected, per-country sending rules you control</li><li>Supervised trials to yourself before anything real</li></ul></section><section class="group"><h3>Meet, close, keep</h3><ul class="ticks"><li>Call sheet before a meeting; debrief and next steps after it</li><li>Meeting deck (HTML, print to PDF) and talk track</li><li>Onboarding after they pay, payment plans, overdue reminder drafts</li><li>Money received against your goal, and what to do today</li><li>Learns which messages and timings worked</li></ul></section><section class="group"><h3>Full auto (off by default)</h3><ul class="ticks"><li>Runs every morning after you type AUTOPILOT to agree</li><li>Sends within the limit, reads replies, offers your booking link to the interested</li><li>Emails you one summary of what needs you</li><li>Always stops for prices, unapproved questions, signatures, payments, logins and CAPTCHAs</li></ul></section></div></div></section>
+<section id="requirements" class="band"><div class="wrap two">
+<div class="box"><h2>What you need</h2><ul class="ticks"><li>Mac or Windows. Windows is untested; tested on Mac only so far</li><li>Python 3.9 or newer and Rust</li><li>An AI app with a Gmail connector and a browser (a separate cost)</li><li>Optional: the claude command for AI-written drafts; without it you get templates</li><li>For full auto: a booking page, a mail account that allows app passwords, and on Mac the keychain</li></ul></div>
+<div class="box not"><h2>What it does not do</h2><ul class="crosses"><li>It does not promise clients, replies, meetings or income</li><li>It does not sign, pay, set final prices or pass a CAPTCHA</li><li>Sending has not been tried with real Gmail, WhatsApp, calendar, payment or signing accounts</li><li>Anti-spam, privacy and platform rules are yours to check; nothing here is legal or tax advice</li></ul></div>
+</div></section>
+<section id="pricing"><div class="wrap price-wrap"><div class="price-card">
+<p class="logo"><span class="wm ">Client<b>Sutra</b></span></p>
+<p class="price">₹999<span>one time</span></p>
+<ul class="ticks"><li>The full product as a zip file</li><li>One person, one purchase</li><li>Licence key by email after payment</li></ul>
+<p class="actions"><button type="button" class="btn solid wide" data-buy="clientsutra" disabled>Checkout opens soon</button></p>
+<p class="fine">AI subscriptions, domains and other services are not included. <a href="terms.html">Terms</a> and <a href="refund.html">refunds</a> are drafts.</p>
 </div>
-<p class="note">A simplified copy of the rule, running in your browser with sample data. The real check compares each number in the draft with your <code>facts.md</code> and the posting. It checks numbers only, so read every draft.</p>
-</section>
-
-<section id="how" class="how">
-<h2>One lead, from feed to payment</h2>
-<ol>
-<li><code>sutra.py run</code><p>Reads public job feeds (Remotive, RemoteOK, Arbeitnow, Jobicy, and Greenhouse or Lever boards you list). Scores each post, prepares a small daily batch and drafts from a template.</p></li>
-<li><code>sutra.py paste posts.txt</code><p>Adds posts you copied or saved yourself, from any site.</p></li>
-<li><code>sutra.py today</code><p>One queue: what needs a draft, what needs your yes, what is due.</p></li>
-<li><code>sutra.py approve 2</code><p>Your yes, after reading. Then <code>make-proposal 2</code> writes a proposal from the approved draft and the posting.</p></li>
-<li><code>sutra.py outbox</code><p>Writes an email draft file where a public address is on record, and a paste list for the rest. You send them.</p></li>
-<li><code>sutra.py sent 2</code><p>You record that you sent it. A follow-up date is set three days out; after a follow-up, seven.</p></li>
-<li><code>sutra.py won 2 1500</code><p>You enter the agreed price. It logs a 50% advance and the balance, can write a plain HTML invoice, and marks money paid when you say it arrived.</p></li>
-</ol>
-</section>
-
-<section id="who" class="who">
-<h2>Who it is for</h2>
-<p>A person comfortable running a command in a terminal, or asking Claude Code to, who wants a pipeline on their own computer. Python 3, no extra packages, no account.</p>
-<p>It ships set up for content, video and automation work. You change the search words and places in <code>config.json</code>; the list of services named in the drafts is inside the script.</p>
-</section>
-
-<section id="limits" class="limits">
-<h2>What it does not do</h2>
-<ul>
-<li><s>Send</s> It never sends a message, posts or applies.</li>
-<li><s>Scrape</s> It does not scrape LinkedIn or other logged-in sites. Those posts you paste.</li>
-<li><s>Invent</s> It does not guess email addresses or prices.</li>
-<li><s>Collect</s> It moves no money. It only records what you say you received.</li>
-<li><s>Promise</s> It cannot promise replies or clients.</li>
-</ul>
-</section>
-
-<section id="buy" class="buy">
-<h2>Buy ClientSutra</h2>
-<p class="price">[PLACEHOLDER: price]</p>
-<p class="where">[PLACEHOLDER: buy link]</p>
-<p>Comes as a folder with the script, sample data, tests and a Claude Code plugin. Your database, facts and drafts stay in a folder you choose with <code>SUTRA_HOME</code>.</p>
-<p class="lic"><strong>Licence.</strong> Paid software, not open source. One purchase covers one person. Use it for your own and client work and change it for yourself; do not resell or share it.</p>
-</section>
+<div class="keybox"><h2>Your licence key</h2><p>Your licence key arrives by email after payment. Activate once, in the ClientSutra folder:<code>python3 engine/licence.py activate YOUR-KEY</code>One purchase covers one user.</p></div></div></section>
+<section id="faq" class="band"><div class="wrap narrow"><h2>Questions</h2><details><summary>Will it send messages without me?</summary><p>No, unless you switch sending or full auto on yourself. Full auto is off until you type it on.</p></details><details><summary>Where is my data?</summary><p>In a clientsutra-data folder on your computer. It stores no password or token.</p></details><details><summary>Do I have to pay other services?</summary><p>The program uses no paid service. Your AI app or Claude Code has its own cost.</p></details><details><summary>Is it a dashboard I fill in by hand?</summary><p>No. It searches, researches and drafts; you approve and take the meetings.</p></details><details><summary>How do I remove it?</summary><p>Remove the schedule, run cargo uninstall clientsutra, then delete the folder and your data folder.</p></details></div></section>
 </main>
-<footer><p>A SUTRA INTELLIGENCE product · Created by Rishav Mishra</p></footer>
-<script src="app.js"></script>
+<footer><div class="wrap">
+<ul><li><a href="terms.html">Terms (draft)</a></li><li><a href="privacy.html">Privacy (draft)</a></li><li><a href="refund.html">Refunds (draft)</a></li></ul>
+<p data-support>A support contact has not been listed yet.</p>
+<p>Sutra Intelligence, created by Rishav Mishra.</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
