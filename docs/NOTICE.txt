@@ -1,0 +1,16 @@
+ClientSutra website: credits and licences
+
+Code
+- three.js r134 (assets/vendor/three.min.js), MIT License, Copyright 2010-2021 three.js authors.
+  Full text: assets/vendor/three-LICENSE.txt
+
+Fonts (SIL Open Font License 1.1, texts in assets/fonts/)
+- Montserrat, Copyright The Montserrat Project Authors
+- IBM Plex Mono, Copyright IBM Corp.
+
+Film (assets/film.mp4)
+- Program output: a real run of ClientSutra on demo data (fictional businesses, .test addresses).
+- No voice. Music and sound effects: synthesized for this film with numpy (no samples), mixed to -14 LUFS.
+- Rendered with Remotion (Remotion License; used as a tool, no Remotion code is shipped) and ffmpeg.
+
+All page code, text, the spool scene and images are original to Sutra Intelligence.

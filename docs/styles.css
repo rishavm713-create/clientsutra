@@ -255,3 +255,7 @@ mark{background:#f4cdd4;color:var(--ink);padding:1px 3px;box-decoration-break:cl
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
   .js-motion [data-in]{opacity:1;transform:none}
 }
+
+.foot-q{margin-top:var(--gap);padding:48px 16px 32px;text-align:center;font-size:13px;line-height:2.2}
+.foot-q p{margin:0 auto;max-width:none}
+.foot-q-mark{display:inline-block;font-family:var(--display);font-size:20px;text-decoration:none;margin-bottom:4px}

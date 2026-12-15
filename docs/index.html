@@ -3,246 +3,368 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ClientSutra: find clients for freelancers in India | ₹999</title>
-<meta name="description" content="Find businesses, research them and get client messages written for you. Built for freelancers and small agencies in India. You approve every message. ₹999 one time.">
+<title>ClientSutra: more client conversations for freelancers | ₹999</title>
+<meta name="description" content="Spend less time chasing clients. ClientSutra finds businesses, checks them and writes each message. You say yes or no. For freelancers and small agencies in India. ₹999 one time.">
 <link rel="canonical" href="https://rishavm713-create.github.io/clientsutra/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ClientSutra: find clients for freelancers in India | ₹999">
-<meta property="og:description" content="Find businesses, research them and get client messages written for you. Built for freelancers and small agencies in India. You approve every message. ₹999 one time.">
+<meta property="og:title" content="ClientSutra: more client conversations for freelancers | ₹999">
+<meta property="og:description" content="Spend less time chasing clients. ClientSutra finds businesses, checks them and writes each message. You say yes or no. For freelancers and small agencies in India. ₹999 one time.">
 <meta property="og:url" content="https://rishavm713-create.github.io/clientsutra/">
 <meta property="og:image" content="https://rishavm713-create.github.io/clientsutra/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClientSutra", "description": "Find businesses, research them and get client messages written for you. Built for freelancers and small agencies in India. You approve every message. ₹999 one time.", "url": "https://rishavm713-create.github.io/clientsutra/", "applicationCategory": "BusinessApplication", "operatingSystem": "macOS, Windows", "offers": {"@type": "Offer", "price": "999", "priceCurrency": "INR", "availability": "https://schema.org/PreOrder"}, "author": {"@type": "Person", "name": "Rishav Mishra", "url": "https://rishavm713-create.github.io/"}, "publisher": {"@type": "Organization", "name": "Sutra Intelligence"}}</script>
-<meta name="theme-color" content="#f1f1ec">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/Gloock-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClientSutra", "description": "Spend less time chasing clients. ClientSutra finds businesses, checks them and writes each message. You say yes or no. For freelancers and small agencies in India. ₹999 one time.", "url": "https://rishavm713-create.github.io/clientsutra/", "applicationCategory": "BusinessApplication", "operatingSystem": "macOS, Linux", "offers": {"@type": "Offer", "price": "999", "priceCurrency": "INR", "availability": "https://schema.org/PreOrder"}, "author": {"@type": "Person", "name": "Rishav Mishra", "url": "https://rishavm713-create.github.io/"}, "publisher": {"@type": "Organization", "name": "Sutra Intelligence"}}</script>
+<meta name="theme-color" content="#020302">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Montserrat.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar"><div class="wrap">
-<a class="wm" href="#top" aria-label="ClientSutra home">ClientSutra</a>
-<nav aria-label="Main"><ul><li><a href="#city">Your city</a></li><li><a href="#homework">Research</a></li><li><a href="#yes">Your yes</a></li><li><a href="#questions">Questions</a></li></ul></nav>
-<a class="btn small" href="#price">₹999</a>
-</div></header>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="mark" href="#top" aria-label="ClientSutra home"><span>Client</span><span class="mark-g">Sutra</span></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#problem">The problem</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#price">Price</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul></nav>
+    <a class="btn btn-s" href="#price">₹999</a>
+  </div>
+</header>
 
 <main id="main">
 
+<!-- 1. Hero: the pain, the promise, the real product -->
 <section class="hero" aria-labelledby="hero-h">
-<div class="wrap hero-grid">
-<div class="hero-copy">
-<h1 id="hero-h" style="--d:1">Find clients in your own city.</h1>
-<p class="lead" style="--d:2">ClientSutra runs on your laptop. It finds businesses, reads their websites and drafts a letter that opens with something it actually saw. You read it. You say yes.</p>
-<div class="ctas" style="--d:3">
-<button class="btn" type="button" data-buy="clientsutra" disabled>Checkout opens soon</button>
-<a class="link" href="#city">Try it on your city</a>
-</div>
-<p class="facts" style="--d:4">₹999, paid once. Your data stays on your computer. Built with Claude.</p>
-</div>
+  <canvas id="spool" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1 id="hero-h"><span class="l1">Your skills are ready.</span> <span class="l2">Now go get paid.</span></h1>
+      <p class="lead">ClientSutra finds businesses that may need you, checks each one, and writes a message about something it really saw. You just say yes or no.</p>
+      <div class="ctas">
+        <button class="btn" type="button" data-buy="clientsutra" disabled>Checkout opens soon</button>
+        <a class="btn btn-ghost" href="#film"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg>Watch the film</a>
+      </div>
+    </div>
 
-<figure class="letter-wrap" style="--d:2">
-<article class="letter" data-ui id="letter" aria-label="A draft letter waiting for approval">
-<header class="letter-top">
-<span>Draft 1 of today</span>
-<span class="state" id="letter-state" aria-live="polite">Waiting for your yes</span>
-</header>
-<div class="letter-meta">
-<p><b>To</b> Meera, Example Dental Group (demo)</p>
-<p><b>Why</b> someone you already know, met at a local event</p>
-<p><b>Subject</b> Taking on work this week</p>
-</div>
-<div class="letter-body">
-<p>Hi Meera,</p>
-<p><mark>I saw this: their website lists three branches and no online booking.</mark></p>
-<p>I have room for new work this week and thought of you. I offer bookkeeping. Related work: Set up monthly reporting for a three-branch clinic. If it would help you or someone you know, reply and I will send a short proposal. If not, no problem at all.</p>
-<p>Sam</p>
-</div>
-<p class="seen">Seen on example.com, 15 Dec. The source stays with the draft.</p>
-<div class="letter-actions">
-<button type="button" class="ui-btn yes" data-verdict="yes">Yes, queue it</button>
-<button type="button" class="ui-btn no" data-verdict="no">Not this one</button>
-<button type="button" class="ui-btn undo" data-verdict="reset" hidden>Undo</button>
-</div>
-<div class="stamp" id="stamp" aria-hidden="true"><span id="stamp-word">Approved</span><small id="stamp-sub">15 Dec · in the queue</small></div>
-</article>
-<figcaption>The program's own demo draft, word for word. Press a button. Nothing leaves this page, and the program sends nothing until you turn sending on.</figcaption>
-</figure>
-</div>
+    <figure class="draft" id="draft" aria-label="A real draft from a demo run, waiting for your yes">
+      <div class="draft-top"><b>First message</b><span class="tag">demo data</span></div>
+      <p class="draft-to">To: BrightPath Coaching (demo)</p>
+      <p class="draft-sub">Your Video Editor role: a freelance option</p>
+      <p>Hi BrightPath Coaching (demo) team,</p>
+      <p><mark>I saw this: posts course reels every week but the last 3 have no captions.</mark></p>
+      <p class="dim">I saw you are hiring for Video Editor. This is not a job application. I offer video editing. Related work: Cut 30 reels for a coaching institute…</p>
+      <div class="draft-act">
+        <span class="state" id="draft-state" aria-live="polite">Waiting for your yes</span>
+        <span class="btns">
+          <button type="button" class="no" data-v="no">No</button>
+          <button type="button" class="yes" data-v="yes">Yes</button>
+        </span>
+      </div>
+      <div class="stamp" aria-hidden="true"><b id="stamp-word">Approved</b><small id="stamp-sub">not sent yet</small></div>
+    </figure>
+  </div>
 </section>
 
-<section class="city" id="city" aria-labelledby="city-h">
-<div class="wrap split">
-<div class="city-copy">
-<h2 id="city-h" data-in>Start where you live.</h2>
-<p data-in>ClientSutra comes with ready searches for each kind of client. Type your city and see the list it starts from.</p>
-<form class="city-form" data-in onsubmit="return false">
-<label for="city-input">Your city</label>
-<input id="city-input" name="city" type="text" value="Pune" autocomplete="address-level2" maxlength="28" spellcheck="false">
-</form>
-<p class="note" data-in>It searches OpenStreetMap out of the box. A Google Maps finder is an optional add-on.</p>
-</div>
-<div class="term" data-ui data-in>
-<pre aria-live="polite"><code><span class="prompt">$ clientsutra presets <span data-city>Pune</span></span>
-<span id="presets">local service businesses in Pune
-coaching institutes in Pune
-private schools and colleges in Pune
-clinic chains in Pune
-professional services firms in Pune
-SaaS companies in Pune
-IT services companies in Pune
-ecommerce brands in Pune
-creators and podcasters in Pune
-real estate developers in Pune
-marketing agencies in Pune
-universities in Pune
-funded startups in Pune
-podcast networks in Pune
-healthcare groups in Pune
-finance companies in Pune
-consumer brands in Pune
-consultants in Pune</span></code></pre>
-</div>
-</div>
+<!-- Facts strip: numbers from the README, nothing else -->
+<section class="strip" aria-label="ClientSutra in four numbers">
+  <ul class="wrap strip-in">
+    <li><b>₹999</b><span>paid once, with no monthly fee</span></li>
+    <li><b>0</b><span>messages sent until you turn sending on</span></li>
+    <li><b>₹2 lakh</b><span>smallest deal it goes after, by default</span></li>
+    <li><b>20</b><span>messages a day at most, by default</span></li>
+  </ul>
 </section>
 
-<section class="homework" id="homework" aria-labelledby="hw-h">
-<div class="wrap split rev">
-<div class="hw-copy">
-<h2 id="hw-h" data-in>Homework before hello.</h2>
-<ul class="notes">
-<li data-in><b>Every fact carries its source and date.</b> The letter may only open with one of them.</li>
-<li data-in><b>Guesses are labelled as guesses.</b> Fit, budget and urgency sit apart from what it saw.</li>
-<li data-in><b>What it can't find stays unknown.</b> It tells you where to look next.</li>
-</ul>
-</div>
-<div class="doc" data-ui data-in>
-<p class="doc-path"><code>queue/1/package/01-research.md</code></p>
-<h3>Research: Example Dental Group (demo)</h3>
-<p class="doc-sub">Made 2026-12-15. example.com</p>
-<h4>Verified facts</h4>
-<p class="hl">I saw this: their website lists three branches and no online booking. <span>source: example.com · date: 2026-12-15 · confidence: medium</span></p>
-<h4>Estimates (not facts)</h4>
-<ul>
-<li>fit: yes: bookkeeping, monthly reporting</li>
-<li>purchasing capacity: unknown</li>
-<li>urgency: unknown</li>
-<li>expected contract value: INR 250,000 (your package, not agreed)</li>
-</ul>
-<h4>Unknown</h4>
-<p>size, funding, ad spend, traffic and engagement, unless listed above (record what you see with <code>observe 1</code>)</p>
-<p class="doc-files">Also in this folder: audit, opportunities, strategy, free asset, offer, proposal, outreach, meeting notes, quality checks.</p>
-</div>
-</div>
+<!-- 2. The film -->
+<section class="film" id="film" aria-labelledby="film-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="film-h">From a name to money in the bank, in 32 seconds.</h2>
+      <p>See the work done for you, shown on made-up businesses.</p>
+    </div>
+    <div class="player">
+      <video id="film-v" src="assets/film.mp4" poster="assets/film-poster.jpg" preload="none" muted loop playsinline width="1280" height="720"></video>
+      <button class="play" id="film-play" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8h3l4-4v12l-4-4H3z"/><path d="M13 7c1.3 1.6 1.3 4.4 0 6M15.5 5c2.6 3 2.6 7 0 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Sound on</span></button>
+    </div>
+    
+  </div>
 </section>
 
-<section class="yes" id="yes" aria-labelledby="yes-h">
-<div class="wrap">
-<h2 id="yes-h" data-in>It waits for your yes.</h2>
-<div class="yes-grid">
-<ul class="rules">
-<li data-in>Sending stays off until you type <code>send on email</code> in your own terminal.</li>
-<li data-in>It stores no password or token.</li>
-<li data-in>Twenty messages a day at most, unless you change it.</li>
-<li data-in>No sign of budget, or below your floor (₹2 lakh, editable)? It skips them. People you know are never filtered.</li>
-<li data-in>A first message is queued only if it says something seen about them and copies no other.</li>
-<li data-in>Each follow-up lets them reply STOP.</li>
-</ul>
-<div class="term light" data-ui data-in>
-<pre><code><span class="prompt">$ clientsutra dashboard</span>
-<b># Control centre 2026-12-15</b>
-
-<b>## Only you (today)</b>
-- nothing
-
-<b>## Client pipeline</b>
-Discovered 1 -> Qualified 1 -> Researched 1
--> Contacted 0 -> Responded 0 -> Meeting 0
--> Proposal 0 -> Negotiation 0 -> Contract 0
--> Advance received 0 -> Onboarding 0
-
-<b>## Done without you today</b>
-- brief: 3
-- warm: 2
-- observe: 1
-- package: 1
-- queue: 2
-
-<b>## Scoreboard (advances actually received)</b>
-- nothing received yet</code></pre>
-</div>
-</div>
-</div>
+<!-- 3. The problem -->
+<section class="problem" id="problem" aria-labelledby="prob-h">
+  <div class="wrap">
+    <h2 id="prob-h" class="scrub">Good work does not find clients by itself. Waiting is what it costs you.</h2>
+    <ol class="pains">
+      <li>
+        <span class="n">01</span>
+        <h3>You post your work and wait.</h3>
+        <p>The clinic three streets away that needs your reels never sees your post. Nobody tells them you exist.</p>
+      </li>
+      <li>
+        <span class="n">02</span>
+        <h3>Copy-paste messages get ignored.</h3>
+        <p>People can tell when a message went to a hundred others. A real one for each business takes hours.</p>
+      </li>
+      <li>
+        <span class="n">03</span>
+        <h3>The money part lives in your head.</h3>
+        <p>Who replied, which proposal is open, whether the advance came in. Things slip, and so do clients.</p>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<section class="after" aria-labelledby="after-h">
-<div class="wrap">
-<div class="after-head">
-<h2 id="after-h" data-in>When they write back.</h2>
-<p data-in>The letter is the start. ClientSutra keeps the book for everything after it.</p>
-</div>
-<div class="ledger" data-in>
-<table>
-<caption class="sr">What ClientSutra prepares at each step, and what stays yours</caption>
-<thead><tr><th scope="col">When</th><th scope="col">It prepares</th><th scope="col">You</th></tr></thead>
-<tbody>
-<tr><th scope="row">They go quiet</th><td>Follow-ups, each with a way to say stop</td><td>Read and approve</td></tr>
-<tr><th scope="row">They want to talk</th><td>Your booking link, a meeting deck and a talk track</td><td>Take the call</td></tr>
-<tr><th scope="row">After the call</th><td>A record of scope, price and next date, and the tasks that follow</td><td>Say what was agreed</td></tr>
-<tr><th scope="row">They ask the price</th><td>A range from your own floor and packages, then a proposal with milestones and a 50% advance</td><td>Set the price</td></tr>
-<tr><th scope="row">They say yes</th><td>Agreement, payment plan and reminders</td><td>Sign and get paid</td></tr>
-<tr><th scope="row">Money arrives</th><td>Advances received, against your own goal</td><td>Keep going</td></tr>
-</tbody>
-</table>
-</div>
-</div>
+<!-- 4. How it works: one thread, scroll story with real output -->
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="how-h">One thread, from a stranger to a repeat client.</h2>
+      <p>Twelve stages, one program. Here are five from a demo run, so you can see the work before you pay.</p>
+    </div>
+    <div class="journey">
+      <div><h3>Win the client</h3><ol start="1">
+        <li><b>Find</b></li>
+        <li><b>Research</b></li>
+        <li><b>Reach out</b></li>
+        <li><b>Follow up</b></li>
+      </ol></div>
+      <div><h3>Close the deal</h3><ol start="5">
+        <li><b>Meet</b></li>
+        <li><b>Proposal</b></li>
+        <li><b>Agreement</b></li>
+        <li><b>Onboard</b></li>
+      </ol></div>
+      <div><h3>Deliver and get paid</h3><ol start="9">
+        <li><b>Do the work</b></li>
+        <li><b>Invoice</b></li>
+        <li><b>Get paid</b></li>
+        <li><b>Renew</b></li>
+      </ol></div>
+    </div>
+    <div class="story">
+      <div class="rail" aria-hidden="true"><i id="rail-fill"></i></div>
+
+      <article class="step" id="city">
+        <div class="step-txt">
+          <span class="k">Step 1: find</span>
+          <h3>It finds who to talk to.</h3>
+          <p>Businesses in your city from public maps, people hiring for your kind of work, and people you already know. Past clients come first.</p>
+        </div>
+        <div class="app">
+          <div class="app-top"><b>People to talk to in Pune</b><span class="tag">demo data</span></div>
+          <ul class="rows">
+            <li><span><b>Sharma Dental Care (demo)</b><small>Someone you already know</small></span><em>95</em></li>
+            <li><span><b>BrightPath Coaching (demo)</b><small>Hiring for work you offer</small></span><em>85</em></li>
+            <li><span><b>CityCare Clinics (demo)</b><small>Hiring for work you offer</small></span><em>85</em></li>
+          </ul>
+          <p class="app-foot">The number is a match score. The best matches come first.</p>
+        </div>
+      </article>
+
+      <article class="step" id="homework">
+        <div class="step-txt">
+          <span class="k">Step 2: research</span>
+          <h3>It looks before it speaks.</h3>
+          <p>It reads their own website for hiring, launches, size and prices. No sign of budget, or below your smallest deal (₹2 lakh unless you change it), and it is not contacted.</p>
+        </div>
+        <div class="app">
+          <div class="app-top"><b>What it noticed</b><span class="tag">demo data</span></div>
+          <ul class="rows">
+            <li><span><b>BrightPath Coaching (demo)</b><small>Posts course reels every week, but the last 3 have no captions.</small></span><em>Saved</em></li>
+          </ul>
+          <p class="app-foot">It also notes hiring, launches, size and prices from their own website.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="step-txt">
+          <span class="k">Step 3: write</span>
+          <h3>Every first message says something real.</h3>
+          <p>A message is queued only if it mentions something actually seen about that business and is not a copy of another one.</p>
+        </div>
+        <div class="app">
+          <div class="app-top"><b>Your message, ready to read</b><span class="tag">demo data</span></div>
+          <div class="msg">
+            <p class="msg-sub">Your Video Editor role: a freelance option</p>
+            <p>Hi BrightPath Coaching (demo) team,</p>
+            <p><mark>I saw this: posts course reels every week but the last 3 have no captions.</mark></p>
+            <p class="dim">I saw you are hiring for Video Editor. This is not a job application. …</p>
+          </div>
+          <p class="app-foot">Written from something actually seen about them.</p>
+        </div>
+      </article>
+
+      <article class="step" id="yes">
+        <div class="step-txt">
+          <span class="k">Step 4: your yes</span>
+          <h3>Your job: yes or no.</h3>
+          <p>Nothing goes out until you approve it. Sending stays off until you switch it on yourself.</p>
+        </div>
+        <div class="app">
+          <div class="app-top"><b>Waiting for you</b><span class="tag">demo data</span></div>
+          <ul class="rows">
+            <li><span><b>Sharma Dental Care (demo)</b><small>First message</small></span><em>Approved</em></li>
+            <li><span><b>BrightPath Coaching (demo)</b><small>First message</small></span><em>Approved</em></li>
+            <li><span><b>CityCare Clinics (demo)</b><small>First message</small></span><em>Approved</em></li>
+          </ul>
+          <p class="app-foot">3 ready to send, at most 20 a day. Nothing has been sent.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="step-txt">
+          <span class="k">Step 5: get paid</span>
+          <h3>It counts money, not activity.</h3>
+          <p>After the call, it prepares a proposal with a 50% advance, the agreement, your invoices and the reminders. Its scoreboard counts only money that actually reached you.</p>
+        </div>
+        <div class="app">
+          <div class="app-top"><b>Invoice: advance</b><span class="tag">demo data</span></div>
+          <dl class="inv">
+            <div><dt>Client</dt><dd>BrightPath Coaching (demo)</dd></div>
+            <div><dt>Project price</dt><dd>₹2,50,000</dd></div>
+            <div class="total"><dt>Advance received</dt><dd>₹1,25,000</dd></div>
+          </dl>
+          <div class="bar" role="img" aria-label="₹1,25,000 of a ₹6,00,000 goal"><i></i></div>
+          <p class="app-foot">Your goal: ₹6,00,000. Still to go: ₹4,75,000.</p>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
 
+<!-- 5. What you get: the result -->
+<section class="get" aria-labelledby="get-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="get-h">Everything between a stranger and money in your bank.</h2>
+    </div>
+    <ul class="gets">
+      <li><h3>Who to contact</h3><p>Businesses in your city, and people already hiring for your work.</p></li>
+      <li><h3>Why them</h3><p>What each one shows, and what you could offer them.</p></li>
+      <li><h3>What to say</h3><p>First messages and follow-ups, written for you to approve.</p></li>
+      <li><h3>Ready for the meeting</h3><p>A deck and talking points for every booked meeting.</p></li>
+      <li><h3>Ready to get paid</h3><p>Proposal, agreement, and an invoice once the work is done.</p></li>
+      <li><h3>Where you stand</h3><p>Money received against your goal, and what to do today.</p></li>
+    </ul>
+    <p class="day-h">Run it each morning and get one short list</p>
+    <ul class="day">
+      <li>Who to contact</li>
+      <li>Why them</li>
+      <li>A message ready</li>
+      <li>Follow-ups due</li>
+      <li>What needs only you</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. Control -->
+<section class="control" aria-labelledby="ctl-h">
+  <div class="wrap control-in">
+    <h2 id="ctl-h">You stay in charge.</h2>
+    <ul>
+      <li><b>Sends nothing</b> until you switch sending on yourself.</li>
+      <li><b>Stores no password.</b> Your data stays in a private folder on your computer.</li>
+      <li><b>Prices, contracts, payments and signatures are yours.</b> It never decides them.</li>
+      <li><b>Full auto is off by default.</b> Even on, it stops for prices, signatures, payments, sign-ins and “are you human” checks.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. How to start -->
+<section class="start" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="start-h">Start in three steps.</h2>
+    </div>
+    <ol class="starts">
+      <li><span class="n">1</span><h3>Buy it</h3><p>Your licence key arrives by email.</p>
+        <div class="app mini"><div class="app-top"><b>New email</b><span class="tag">demo data</span></div><p class="mini-main">Your licence key</p><p class="app-foot">For one person, on one computer.</p></div></li>
+      <li><span class="n">2</span><h3>Set it up</h3><p>Follow the instructions in the download.</p>
+        <div class="app mini"><div class="app-top"><b>Set up</b><span class="tag">demo data</span></div><p class="mini-main">Licence key accepted</p><p class="app-foot">You do this once, with internet.</p></div></li>
+      <li><span class="n">3</span><h3>Show it your work</h3><p>It reads your CV and asks only what is missing.</p>
+        <div class="app mini"><div class="app-top"><b>Question</b><span class="tag">demo data</span></div><p class="mini-main">What do you sell?</p><p class="app-foot">Your answer: video editing</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 8. Price -->
 <section class="price" id="price" aria-labelledby="price-h">
-<div class="wrap price-grid">
-<div class="stamp-big" data-in>
-<h2 id="price-h"><span class="amount">₹999</span><span class="once">One time, for one person.</span></h2>
-</div>
-<div class="price-copy">
-<ul class="incl" data-in><li>Daily prospect search</li><li>Sourced research, audit and offer per prospect</li><li>Drafts and follow-ups</li><li>Proposals, agreements and payment reminders</li><li>Meeting deck and talk track</li><li>Dashboard and pipeline</li></ul>
-<div data-in><button class="btn" type="button" data-buy="clientsutra" disabled>Checkout opens soon</button></div>
-<div class="licence" data-in><p>Your licence key arrives by email. Run this once, with internet:</p><pre><code>python3 engine/licence.py activate YOUR-KEY</code></pre><p>It works on one computer. To move computers, reply to the purchase email.</p></div>
-<p class="note" data-in>You need macOS or Linux, Python 3.9 or newer and Rust. Claude Code (its own subscription) writes the drafts; without it you get template drafts to edit.</p>
-<p class="note" data-in>No refunds once the key and download are delivered, except a double charge, a key or download that never arrives, or a fault support cannot fix in 7 days. <a href="refund.html">Refund policy</a></p>
-</div>
-</div>
+  <div class="wrap">
+    <div class="price-card">
+      <div class="price-l">
+        <h3>What you get</h3>
+        <ul class="incl">
+          <li>A daily search for new clients</li>
+          <li>Research and an offer for each business</li>
+          <li>Messages and follow-ups written for you</li>
+          <li>A deck and talking points for meetings</li>
+          <li>Proposals, agreements and payment reminders</li>
+          <li>A dashboard of your clients and money</li>
+        </ul>
+      </div>
+      <div class="price-r">
+        <h2 id="price-h"><span class="amt">₹999</span> <span class="once">one time, for one person.</span></h2>
+        <p class="price-why">No monthly fee.</p>
+        <button class="btn btn-l" type="button" data-buy="clientsutra" disabled>Checkout opens soon</button>
+        <p class="risk">If it does not work as described on a supported computer, and support cannot fix it within 7 days of your report, you get your money back.</p>
+        <p class="fine">Also refunded: a double charge, or a key or download that never arrives. Otherwise there are no refunds once they are delivered. <a href="refund.html">Refund policy</a></p>
+        <p class="fine">Your licence key arrives by email. It works on one computer.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="faq" id="questions" aria-labelledby="faq-h">
-<div class="wrap faq-grid">
-<h2 id="faq-h">Limits and questions.</h2>
-<div class="tiles">
-<details name="faq" open><summary>What are the limits?</summary><div><ul><li>Windows is not yet tested. Full auto needs a Mac.</li><li>No clients, replies or income are promised.</li><li>Without the optional AI you get template drafts to edit.</li><li>Anti-spam, privacy and platform rules are yours to follow. It gives no legal or tax advice.</li></ul></div></details>
-<details name="faq"><summary>Will it message people without asking?</summary><div><p>No. Sending is off until you turn it on in your own terminal. Full auto is a separate switch, also off by default.</p></div></details>
-<details name="faq"><summary>Can it run by itself?</summary><div><p>Only if you turn on full auto. Then it runs each morning and emails you one summary. It still stops for prices, signatures, payments, logins and CAPTCHAs.</p></div></details>
-<details name="faq"><summary>Do I need a paid AI?</summary><div><p>No. It is optional. Without it you get template drafts to edit.</p></div></details>
-<details name="faq"><summary>Where is my data?</summary><div><p>On your computer, in <code>~/clientsutra-data</code>.</p></div></details>
-<details name="faq"><summary>Can I buy it now?</summary><div><p>Not yet. Checkout is not open.</p></div></details>
-</div>
-</div>
+<!-- 9. FAQ -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-in">
+    <h2 id="faq-h"><span id="questions"></span>Questions.</h2>
+    <div class="qs">
+      <details><summary>Will it message people without asking?</summary><p>No. Sending is off until you switch it on yourself. Full auto is a separate switch, also off by default.</p></details>
+      <details><summary>Will it get me clients?</summary><p>No clients, replies or income are promised. It does the finding, research, writing and tracking, so more of your day goes to real conversations. The work and the yes are still yours.</p></details>
+      <details><summary>Can it run by itself?</summary><p>Only if you turn on full auto. Then it runs each morning and emails you one summary. It still stops for prices, signatures, payments, sign-ins and “are you human” checks. Full auto needs a Mac, a booking page and an email account that lets a program sign in with its own separate password.</p></details>
+      <details><summary>Where is my data?</summary><p>On your computer, in a private folder. ClientSutra stores no password.</p></details>
+      <details><summary>What do I need?</summary><p>A Mac or Linux computer. ClientSutra is a program you set up by typing a few commands; the download lists them, along with two free helper programs to install first. So far it has been tested on Mac only, and Windows is not yet tested. An AI writing assistant (Claude, paid for separately) is optional: it writes the drafts. Without it you get template drafts to edit. No paid service is needed.</p></details>
+      <details><summary>What are the limits?</summary><p>No clients, replies or income are promised. Anti-spam, privacy and platform rules are yours to follow. It gives no legal or tax advice.</p></details>
+      <details><summary>How do invoices work?</summary><p>Your team uses a shared sheet with no money in it: the work, who it is assigned to, the date it is done. Prices and client emails stay in a private money sheet on your computer. An invoice is drafted once work is assigned, and emailed only after your yes and once the work is marked done. Reminders are drafted on the due date and 3 and 7 days later. Emailing works only after you set up your email and switch sending on; real sending has not been tested yet. Until then, invoices are listed for you to send.</p></details>
+      <details data-closed-only><summary>Can I buy it now?</summary><p>Not yet. Checkout is not open.</p></details>
+    </div>
+  </div>
 </section>
+
+<!-- 10. Last call -->
+<section class="last" aria-labelledby="last-h">
+  <div class="wrap">
+    <h2 id="last-h">Your next client is already in your city.</h2>
+    <p>Let ClientSutra find them and write to them. You just say yes or no.</p>
+    <button class="btn btn-l" type="button" data-buy="clientsutra" disabled>Checkout opens soon</button>
+  </div>
+</section>
+
 </main>
 
 <footer class="foot">
-<div class="wrap foot-grid">
-<a class="foot-mark" href="#top">ClientSutra</a>
-<a class="foot-cta" href="#price"><span>Get it for ₹999</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32 32 8M14 8h18v18" fill="none" stroke="currentColor" stroke-width="4"/></svg></a>
-<div class="foot-tile">
-<p>ClientSutra is one of the <a href="https://rishavm713-create.github.io/sutra-intelligence-site/">Sutra Intelligence</a> products · Created by <a href="https://github.com/rishavm713-create">Rishav Mishra</a> · <a href="https://rishavm713-create.github.io/">Portfolio</a> · Built with Claude</p>
-<p data-support>A support contact has not been listed yet.</p>
-</div>
-<div class="foot-tile">
-<p><a href="https://rishavm713-create.github.io/sutra-intelligence-site/">Sutra Intelligence</a> · <a href="https://github.com/rishavm713-create/file-sutra">FileSutra</a> · <a href="https://editsutra.github.io/">EditSutra</a> · <a href="https://github.com/rishavm713-create/token-zombie">Token Zombie</a> · <a href="https://github.com/rishavm713-create/jobsutra">JobSutra</a> · <a href="https://github.com/rishavm713-create/websutra">WebSutra</a></p>
-<ul><li><a href="terms.html">Terms (draft)</a></li><li><a href="privacy.html">Privacy (draft)</a></li><li><a href="refund.html">Refunds (draft)</a></li></ul>
-</div>
-</div>
+  <div class="wrap foot-in">
+    <p class="foot-mark"><a href="#top" aria-label="ClientSutra, back to top"><span>Client</span><span class="mark-g">Sutra</span></a></p>
+    <p>A Sutra Intelligence product.</p>
+    <p class="foot-support" data-support hidden>A support contact has not been listed yet.</p>
+    <ul class="foot-links">
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="refund.html">Refunds</a></li>
+      <li><a href="NOTICE.txt">Credits</a></li>
+    </ul>
+    <p>© 2026 Sutra Intelligence · Rishav Mishra. All rights reserved.</p>
+  </div>
 </footer>
+
 <script src="config.js"></script>
-<script src="assets/vendor/gsap.min.js"></script>
 <script src="main.js"></script>
+<script src="assets/vendor/three.min.js" defer></script>
+<script src="page.js" defer></script>
 </body>
 </html>
