@@ -126,6 +126,19 @@ Nothing was sent.
 - Without the optional AI you get template drafts to edit.
 - Anti-spam, privacy and platform rules are yours to follow. It gives no legal or tax advice.
 
+## From first message to money in the bank
+
+**Find a client → research → reach out → follow up → meet → proposal and agreement → onboard → do the work → invoice → get paid → ask for the next one.**
+
+| After they say yes | How it works |
+|---|---|
+| Team sheet | Your team fills who has the work and when it is done. No prices or payments in it |
+| Money sheet | Stays on your computer: price, client email, invoice, payment, due date |
+| Invoice | Drafted when work is assigned. Sent only after your yes **and** the work is marked done |
+| Reminders | On the due date, then 3 and 7 days later. They stop when you mark it paid |
+
+Sending by email needs your mail set up, and has not yet been tried with a real mail account. You mark payments as paid; the program does not read your bank.
+
 ## Price and licence key
 
 ### What ₹999 gets you
