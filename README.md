@@ -109,6 +109,20 @@ Nothing was sent.
 </details>
 
 <details>
+<summary><b>After the client says yes</b></summary>
+
+- A page for every client: paid, unpaid, overdue and your next step (`clientsutra clients`)
+- Dated project tasks; overdue ones show on your morning list
+- Invoices drafted when your team marks work done and approved; emailed after your yes
+- Payment reminders on the due date, then 3 and 7 days later, until you mark it paid
+- Agency mode: team workload, a file per member with only their rows and no money, monthly retainers, costs and profit per client
+- `clientsutra backup`: one zip of your data with CSV copies
+
+Invoice emails and reminders are tested with a pretend mail server, not yet with a real account. You mark payments received yourself.
+
+</details>
+
+<details>
 <summary><b>Requirements</b></summary>
 
 - Python 3.9 or newer
